@@ -1,0 +1,7 @@
+Gene,Classification,Signal_Peptide_Range_FullTranscript,Alpha1_Domain_Range_Mature,Alpha1_Domain_Range_FullTranscript,Alpha2_Domain_Range_Mature,Alpha2_Domain_Range_FullTranscript,Alpha3_Domain_Range_Mature,Alpha3_Domain_Range_FullTranscript,Encoding_Exons,Notes
+HLA-A,Classical,1-24,1-90,25-114,91-182,115-206,183-274,207-298,"2, 3, 4",
+HLA-B,Classical,1-24,1-90,25-114,91-182,115-206,183-274,207-298,"2, 3, 4",
+HLA-C,Classical,1-24,1-90,25-114,91-182,115-206,183-274,207-298,"2, 3, 4",
+HLA-E,Non-classical,1-24,1-90,25-114,91-182,115-206,183-274,207-298,"2, 3, 4",
+HLA-F,Non-classical,1-24,1-90,25-114,91-182,115-206,183-274,207-298,"2, 3, 4",
+HLA-G,Non-classical,1-24,1-90,25-114,91-182,115-206,183-274,207-298,"2, 3, 4",G2/G3/G4 splice isoforms lack alpha2 and/or alpha3

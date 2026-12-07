@@ -1,0 +1,16 @@
+Gene,Chain_Type,Classification,Signal_Peptide_Range_FullTranscript,Domain1_Name,Domain1_Range_Mature,Domain1_Range_FullTranscript,Domain2_Name,Domain2_Range_Mature,Domain2_Range_FullTranscript,Encoding_Exons,Notes
+HLA-DRA,Alpha,Classical,1-25,Alpha1,1-90,26-115,Alpha2,91-182,116-207,"2, 3",Alpha2 is non-polymorphic/structural
+HLA-DQA1,Alpha,Classical,1-23,Alpha1,1-90,24-113,Alpha2,91-182,114-205,"2, 3",
+HLA-DQA2,Alpha,Non-classical,1-23,Alpha1,1-90,24-113,Alpha2,91-182,114-205,"2, 3",
+HLA-DPA1,Alpha,Classical,1-28,Alpha1,1-90,29-118,Alpha2,91-182,119-210,"2, 3",
+HLA-DRB1,Beta,Classical,1-29,Beta1,1-94,30-123,Beta2,95-188,124-217,"2, 3",
+HLA-DRB3,Beta,Classical,1-29,Beta1,1-94,30-123,Beta2,95-188,124-217,"2, 3",
+HLA-DRB4,Beta,Classical,1-29,Beta1,1-94,30-123,Beta2,95-188,124-217,"2, 3",
+HLA-DRB5,Beta,Classical,1-29,Beta1,1-94,30-123,Beta2,95-188,124-217,"2, 3",
+HLA-DQB1,Beta,Classical,1-32,Beta1,1-94,33-126,Beta2,95-188,127-220,"2, 3",
+HLA-DQB2,Beta,Non-classical,1-32,Beta1,1-94,33-126,Beta2,95-188,127-220,"2, 3",
+HLA-DPB1,Beta,Classical,1-29,Beta1,1-94,30-123,Beta2,95-188,124-217,"2, 3",
+HLA-DMA,Alpha,Non-classical (peptide-loading chaperone),1-24,Alpha1,1-84,25-108,Alpha2,85-178,109-202,"2, 3",Approximate boundaries; fewer solved structures
+HLA-DMB,Beta,Non-classical (peptide-loading chaperone),1-31,Beta1,1-93,32-124,Beta2,94-187,125-218,"2, 3",Approximate boundaries; fewer solved structures
+HLA-DOA,Alpha,Non-classical (peptide-loading chaperone),1-24,Alpha1,1-90,25-114,Alpha2,91-182,115-206,"2, 3",Approximate boundaries; fewer solved structures
+HLA-DOB,Beta,Non-classical (peptide-loading chaperone),1-24,Beta1,1-94,25-118,Beta2,95-188,119-212,"2, 3",Approximate boundaries; fewer solved structures
